@@ -27,8 +27,10 @@ Sou estudante do ensino medio e estou cursando T.I e apredendo as tecnologias at
 <ul type="circle">
 <li>💻Informática para Internet - Novo E.M</li>
 <li>💻 Curso de Java Script - CBF-cursos</li>
-<li>💻 Curso de Html e Css - Curso em Video</li>
+<li>💻 </li>
 </ul>
+<h2>Graduando </h2>
+<li>💻 Análise e Desenvolvimento de Sistemas - FIAP  </li>
 <h2>Habilidades</h2>
 <p>Tenho uma boa noção das tecnologias Html e Css   <img align="center" alt="Rafa-CSS" height="30" width="40" src="https://github.com/jaovictorz/jaovictorz/assets/149122769/8246dbde-1634-4343-a46a-9ef9c1e567c9"> <img align="center" alt="Rafa-CSS" height="30" width="40" src="https://github.com/jaovictorz/jaovictorz/assets/149122769/535dca32-5da0-4af3-a541-5b35b568e188"> ja pensando em sempre construir templates intuitivos, modernos e funcional . Ja em Java Script  <img align="center" alt="Rafa-CSS" height="30" width="40" src="https://github.com/jaovictorz/jaovictorz/assets/149122769/65ef0013-4c40-44b4-8512-7dc93824e454"> estou cursando ainda ou seja sei so o basico e tenho uma boa base  de hardware </p>
 <p> </p>
