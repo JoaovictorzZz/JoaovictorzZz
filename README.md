@@ -1,7 +1,7 @@
 <h2>Olá,Meu nome e João Victor Da Silva Vieira</h2> 
 
 
-Sou estudante do ensino medio e estou cursando T.I e apredendo as tecnologias atuais ,sou um programador na aréa de front-end mais querendo migrar pra full stack  e ser um desemvolvedor de sofwares
+Sou estudante  estou cursando ADS e buscando as tecnologias atuais pra inovar no mercado, com foco em de tornar um Desenvolvedor Full Stack.
 
 <h2>Meus conhecimentos</h2>
 <div style="display: inline_block"><br>
