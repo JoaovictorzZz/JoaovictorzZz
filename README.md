@@ -22,7 +22,7 @@
   <li><strong>Tailwind CSS:</strong> Conhecimento de base, aplicando no desenvolvimento de interfaces responsivas.</li>
   <li><strong>JavaScript:</strong>  conhecimento no nível básico.</li>
   <li><strong>Python (POO):</strong> Em estudo, com foco em back-end e Programação Orientada a Objetos.</li>
-  <li><strong>Hardware:</strong> Boa base de conhecimento em hardware.</li>
+  <li><strong>Hardware:</strong> Boa base de conhecimento em hardware e montagem de PC.</li>
 </ul>
 <hr>
 <h2>🎓 Graduando</h2>
