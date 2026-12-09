@@ -1,4 +1,4 @@
-
+ 
 <h1 align="center">Olá, eu sou o João Victor Da Silva Vieira 👋</h1>
  
 <p align="center">
@@ -13,6 +13,7 @@
   <img align="center" alt="CSS3" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
   <img align="center" alt="Tailwind CSS" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg">
   <img align="center" alt="Python" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
+  <img align="center" alt="FastAPI" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg">
   <img align="center" alt="Docker" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg">
 </div>
 <hr>
@@ -22,6 +23,11 @@
   <li><strong>Tailwind CSS:</strong> Conhecimento de base, aplicando no desenvolvimento de interfaces responsivas.</li>
   <li><strong>JavaScript:</strong> conhecimento no nível básico.</li>
   <li><strong>Python (POO):</strong> Em estudo, com foco em back-end e Programação Orientada a Objetos.</li>
+  <li><strong>APIs REST com FastAPI:</strong> Desenvolvimento de APIs REST utilizando FastAPI.</li>
+  <li><strong>Engenharia de contexto:</strong> Aplicação de contexto para melhorar as interações com inteligência artificial.</li>
+  <li><strong>MCP (Model Context Protocol):</strong> Conhecimento do protocolo para conectar modelos de IA a ferramentas e fontes de dados.</li>
+  <li><strong>Skills:</strong> Criação e utilização de habilidades para ampliar as capacidades de agentes de IA.</li>
+  <li><strong>Agentes de IA:</strong> Conhecimento sobre agentes e fluxos de trabalho com inteligência artificial.</li>
   <li><strong>Hardware:</strong> Boa base de conhecimento em hardware e montagem de PC.</li>
 </ul>
 <hr>
