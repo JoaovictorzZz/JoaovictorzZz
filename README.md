@@ -33,9 +33,9 @@
 <ul type="circle">
   <li>💻 Informática para Internet — Novo E.M</li>
   <li>💻 Curso de JavaScript — CBF-Cursos</li>
-  <li>🤖 Engenharia de software na era da IA: como usar IA no fluxo real de desenvolvimento — Google + Alura</li>
-  <li>🐍 FastAPI e Python: construindo APIs com autenticação, banco de dados e deploy — Google + Alura</li>
-  <li>🐍 Python: aplicando a Orientação a Objetos — Google + Alura</li>
+  <li>🤖 Engenharia de software na era da IA: como usar IA no fluxo real de desenvolvimento </li>
+  <li>🐍 FastAPI e Python: construindo APIs com autenticação, banco de dados e deploy </li>
+  <li>🐍 Python: aplicando a Orientação a Objetos </li>
   <li>✨ Imersão Engenharia de Software: Dev na Era da IA — Google + Alura</li>
 </ul>
 <hr>
