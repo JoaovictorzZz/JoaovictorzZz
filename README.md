@@ -1,4 +1,4 @@
- 
+
 <h1 align="center">Olá, eu sou o João Victor Da Silva Vieira 👋</h1>
  
 <p align="center">
@@ -20,7 +20,7 @@
 <ul>
   <li><strong>HTML & CSS:</strong> Boa noção das tecnologias, sempre pensando em construir templates intuitivos, modernos e funcionais.</li>
   <li><strong>Tailwind CSS:</strong> Conhecimento de base, aplicando no desenvolvimento de interfaces responsivas.</li>
-  <li><strong>JavaScript:</strong>  conhecimento no nível básico.</li>
+  <li><strong>JavaScript:</strong> conhecimento no nível básico.</li>
   <li><strong>Python (POO):</strong> Em estudo, com foco em back-end e Programação Orientada a Objetos.</li>
   <li><strong>Hardware:</strong> Boa base de conhecimento em hardware e montagem de PC.</li>
 </ul>
@@ -33,6 +33,10 @@
 <ul type="circle">
   <li>💻 Informática para Internet — Novo E.M</li>
   <li>💻 Curso de JavaScript — CBF-Cursos</li>
+  <li>🤖 Engenharia de software na era da IA: como usar IA no fluxo real de desenvolvimento — Google + Alura</li>
+  <li>🐍 FastAPI e Python: construindo APIs com autenticação, banco de dados e deploy — Google + Alura</li>
+  <li>🐍 Python: aplicando a Orientação a Objetos — Google + Alura</li>
+  <li>✨ Imersão Engenharia de Software: Dev na Era da IA — Google + Alura</li>
 </ul>
 <hr>
 <h2>📫 Contatos</h2>
@@ -40,4 +44,3 @@
   <li>✉️ <strong>Email:</strong> joaovconst@gmail.com</li>
   <li>📱 <strong>Telefone:</strong> (15) 99855-4798</li>
 </ul>
- 
