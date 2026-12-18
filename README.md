@@ -1,4 +1,3 @@
- 
 <h1 align="center">Olá, eu sou o João Victor Da Silva Vieira 👋</h1>
  
 <p align="center">
@@ -15,6 +14,7 @@
   <img align="center" alt="Python" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
   <img align="center" alt="FastAPI" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg">
   <img align="center" alt="Docker" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg">
+  <img align="center" alt="Google Antigravity" height="40" width="40" src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/antigravity.svg">
 </div>
 <hr>
 <h2>🎯 Habilidades</h2>
